@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab Reports - Hospital EMR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Laboratory Reports</h1>
+        <a href="index.html">Back to Home</a>
+    </header>
+
+    <main>
+        <h2>Add Lab Report</h2>
+
+        <form id="labReportForm">
+            <label for="patientId">Patient ID</label>
+            <input type="number" id="patientId" required>
+
+            <label for="testName">Test Name</label>
+            <input type="text" id="testName" required>
+
+            <label for="testDate">Test Date</label>
+            <input type="date" id="testDate" required>
+
+            <label for="result">Test Result</label>
+            <textarea id="result" required></textarea>
+
+            <label for="normalRange">Normal Range</label>
+            <input type="text" id="normalRange">
+
+            <label for="remarks">Remarks</label>
+            <textarea id="remarks"></textarea>
+
+            <button type="button">Save Lab Report</button>
+        </form>
+    </main>
+
+</body>
+</html>
