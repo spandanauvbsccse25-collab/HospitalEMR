@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diagnosis - Hospital EMR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Diagnosis Management</h1>
+        <a href="index.html">Back to Home</a>
+    </header>
+
+    <main>
+        <h2>Add Diagnosis</h2>
+
+        <form id="diagnosisForm">
+            <label for="patientId">Patient ID</label>
+            <input type="number" id="patientId" required>
+
+            <label for="doctorId">Doctor ID</label>
+            <input type="number" id="doctorId" required>
+
+            <label for="diagnosisDate">Diagnosis Date</label>
+            <input type="date" id="diagnosisDate" required>
+
+            <label for="condition">Medical Condition</label>
+            <input type="text" id="condition" required>
+
+            <label for="description">Description</label>
+            <textarea id="description" required></textarea>
+
+            <label for="recommendations">Recommendations</label>
+            <textarea id="recommendations"></textarea>
+
+            <button type="button">Save Diagnosis</button>
+        </form>
+    </main>
+
+</body>
+</html>
